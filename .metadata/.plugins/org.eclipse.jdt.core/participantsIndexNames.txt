@@ -1,0 +1,5 @@
+INDEX VERSION 1.134
+D:\work space\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2046146385.index
+\LSRweb\src\main\java
+D:\work space\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3845585131.index
+\LSR_achador e perdidos\src\main\java
